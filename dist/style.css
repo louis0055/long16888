@@ -122,3 +122,5 @@ h2 { font-size: 22px; line-height: 1.4; }
   background: var(--bg);
 }
 [hidden] { display: none !important; }
+.promos { display: grid; gap: 12px; margin-top: 14px; }
+.promos img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
